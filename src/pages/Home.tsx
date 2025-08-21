@@ -92,12 +92,9 @@ export default function Home() {
           <p className="text-xl md:text-2xl font-light animate-fade-up" style={{ animationDelay: "0.2s" }}>
             Authentic flavors from the land of seven hills
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up" style={{ animationDelay: "0.4s" }}>
+          <div className="flex justify-center animate-fade-up" style={{ animationDelay: "0.4s" }}>
             <Button size="lg" className="shadow-warm hover:shadow-elegant transition-all duration-300" asChild>
               <Link to="/menu">View Menu</Link>
-            </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-foreground" asChild>
-              <a href="tel:+919876543210">Reserve by Phone</a>
             </Button>
           </div>
         </div>
@@ -259,26 +256,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section className="py-16 bg-gradient-warm text-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">Stay Updated</h2>
-          <p className="text-white/90 mb-8 max-w-2xl mx-auto">
-            Subscribe to our newsletter for special offers, new menu items, and exclusive events
-          </p>
-          
-          <div className="max-w-md mx-auto flex space-x-4">
-            <Input 
-              type="email" 
-              placeholder="Enter your email" 
-              className="bg-white/10 border-white/20 text-white placeholder:text-white/70"
-            />
-            <Button variant="secondary" className="shrink-0">
-              Subscribe
-            </Button>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }

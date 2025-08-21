@@ -60,11 +60,8 @@ export function Navbar() {
           </div>
 
           {/* Desktop Actions */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden md:flex items-center">
             <ThemeToggle />
-            <Button variant="default" className="shadow-warm hover:shadow-elegant transition-all duration-300">
-              Order Online
-            </Button>
           </div>
 
           {/* Mobile menu button */}
@@ -101,11 +98,6 @@ export function Navbar() {
                   {item.name}
                 </Link>
               ))}
-              <div className="px-3 py-2">
-                <Button className="w-full shadow-warm">
-                  Order Online
-                </Button>
-              </div>
             </div>
           </div>
         )}

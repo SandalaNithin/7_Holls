@@ -83,7 +83,7 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Hours & Newsletter */}
+          {/* Hours */}
           <div className="space-y-4">
             <h4 className="font-semibold">Hours</h4>
             <div className="space-y-2 text-sm">
@@ -91,42 +91,6 @@ export function Footer() {
                 <Clock className="h-4 w-4 text-muted-foreground" />
                 <span className="text-foreground">Mon-Sun: 11:00 AM - 10:00 PM</span>
               </div>
-            </div>
-            
-            <div className="space-y-3">
-              <h4 className="font-semibold">Newsletter</h4>
-              <p className="text-xs text-muted-foreground">Get updates on new dishes and special offers</p>
-              <div className="flex space-x-2">
-                <Input 
-                  type="email" 
-                  placeholder="Your email" 
-                  className="text-sm"
-                />
-                <Button size="sm" variant="default">
-                  Subscribe
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Order Online Section */}
-        <div className="mt-8 pt-8 border-t">
-          <div className="flex flex-col sm:flex-row items-center justify-between space-y-4 sm:space-y-0">
-            <div>
-              <p className="text-sm font-medium">Order Online</p>
-              <p className="text-xs text-muted-foreground">Available on popular delivery platforms</p>
-            </div>
-            <div className="flex space-x-4">
-              <Button variant="outline" size="sm">
-                Swiggy
-              </Button>
-              <Button variant="outline" size="sm">
-                Zomato
-              </Button>
-              <Button variant="outline" size="sm">
-                WhatsApp Order
-              </Button>
             </div>
           </div>
         </div>
